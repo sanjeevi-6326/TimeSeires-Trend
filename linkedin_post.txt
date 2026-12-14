@@ -1,0 +1,14 @@
+📈 Time-Series Trend Analysis
+
+I analysed 3 years of monthly sales (simulated data) using pandas.
+
+🔹 Year-on-year growth: 12.6%
+🔹 Peak season: October to December
+🔹 Forecast for the next 3 months: ₹5.37L, ₹4.33L, ₹3.69L
+🔹 Backtest error: 3.2%
+
+My takeaway: ignoring seasonality can make a forecast badly wrong.
+
+GitHub: [your repo link]
+
+#TimeSeries #Pandas #Python #Forecasting #DataAnalytics #BTech #AIandDS

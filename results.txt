@@ -1,0 +1,19 @@
+Year-on-year growth (last 12 months): 12.6%
+Backtest error (MAPE): seasonal method 3.2%, 3-month average 19.3%
+Forecast Dec 2026: 5.37 lakh
+Forecast Jan 2027: 4.33 lakh
+Forecast Feb 2027: 3.69 lakh
+Seasonal index:
+date
+1     0.92
+2     0.74
+3     0.94
+4     0.99
+5     0.95
+6     0.87
+7     0.93
+8     1.08
+9     1.00
+10    1.31
+11    1.18
+12    1.14
